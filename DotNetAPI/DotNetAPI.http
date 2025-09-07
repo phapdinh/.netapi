@@ -1,0 +1,12 @@
+@DotNetAPI_HostAddress = http://localhost:5099
+
+GET {{DotNetAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{DotNetAPI_HostAddress}}/books/
+Accept: application/json
+
+###
+GET {{DotNetAPI_HostAddress}}/books/3
+Accept: application/json
