@@ -36,13 +36,43 @@ namespace DotNetAPI.Controllers
             return Ok(books);
         }
         [HttpGet("{id}")]
-        public ActionResult<List<Book>> GetBooksById(int id)
+        public ActionResult<List<Book>> GetBookById(int id)
         {
             var book = books.FirstOrDefault(x => x.Id == id);
             if (book == null)
                 return NotFound();
 
             return Ok(book);
+        }
+        [HttpPost]
+        public ActionResult<Book> AddBook(Book newBook)
+        {
+            if (newBook == null)
+                return BadRequest();
+
+            books.Add(newBook);
+            return CreatedAtAction(nameof(GetBookById), new { id = newBook.Id}, newBook);
+        }
+        [HttpPut]
+        public IActionResult UpdateBook(Book updatedBook)
+        {
+            var book = books.FirstOrDefault(x => x.Id == updatedBook.Id);
+            if (book == null)
+                return NotFound();
+            book.Title = updatedBook.Title;
+            book.Author = updatedBook.Author;
+            book.YearPublished = updatedBook.YearPublished;
+
+            return NoContent();
+        }
+        [HttpDelete("{id}")]
+        public IActionResult DeleteBook(int id)
+        {
+            var book = books.FirstOrDefault(x => x.Id == id);
+            if (book == null)
+                return NotFound();
+            books.Remove(book);
+            return NoContent();
         }
     }
 }

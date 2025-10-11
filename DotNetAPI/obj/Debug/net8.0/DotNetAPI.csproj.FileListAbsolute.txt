@@ -26,7 +26,6 @@ C:\Users\centr\source\repos\DotNetAPI\DotNetAPI\obj\Debug\net8.0\staticwebassets
 C:\Users\centr\source\repos\DotNetAPI\DotNetAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\centr\source\repos\DotNetAPI\DotNetAPI\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\centr\source\repos\DotNetAPI\DotNetAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Users\centr\source\repos\DotNetAPI\DotNetAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\centr\source\repos\DotNetAPI\DotNetAPI\obj\Debug\net8.0\DotNetAPI.csproj.Up2Date
 C:\Users\centr\source\repos\DotNetAPI\DotNetAPI\obj\Debug\net8.0\DotNetAPI.dll
 C:\Users\centr\source\repos\DotNetAPI\DotNetAPI\obj\Debug\net8.0\refint\DotNetAPI.dll

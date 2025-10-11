@@ -9,4 +9,26 @@ Accept: application/json
 
 ###
 GET {{DotNetAPI_HostAddress}}/books/3
-Accept: application/json
+
+###
+POST {{DotNetAPI_HostAddress}}/books
+Content-Type: application/json
+{
+  "id": 6,
+  "title": "Harry Potter",
+  "author": "JK Rowling",
+  "yearPublished": 1990
+}
+
+###
+PUT {{DotNetAPI_HostAddress}}/books
+Content-Type: application/json
+{
+  "id": 3,
+  "title": "Narnia",
+  "author": "CS Lewis",
+  "yearPublished": 1970
+}
+
+###
+DELETE {{DotNetAPI_HostAddress}}/books/1
